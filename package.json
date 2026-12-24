@@ -46,7 +46,7 @@
         "@umoteam/editor": "^11.1.1",
         "@vueform/multiselect": "^2.6.11",
         "@vueform/slider": "^2.1.10",
-        "axios": "^1.20.0",
+        "axios": "^1.23.0",
         "ckeditor5": "^48.5.0",
         "js-cookie": "^3.0.8",
         "laravel-vue-pagination": "^4.1.3",
